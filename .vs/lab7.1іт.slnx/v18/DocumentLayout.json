@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7AAC63E-0D65-4590-88AE-977C0609D20A}|lab7.1\u0456\u0442\\lab7.1\u0456\u0442.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B7AAC63E-0D65-4590-88AE-977C0609D20A}|lab7.1\u0456\u0442\\lab7.1\u0456\u0442.vcxproj|solutionrelative:lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T18:37:26.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab7.1\u0456\u0442.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp",
+              "RelativeDocumentMoniker": "lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp",
+              "RelativeToolTip": "lab7.1\u0456\u0442\\lab7.1\u0456\u0442.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T15:36:56.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
